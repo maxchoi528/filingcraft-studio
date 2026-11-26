@@ -11,8 +11,8 @@
 - Privacy Policy: https://filingcraft-studio.pages.dev/privacy/
 
 ## Official Distribution & Store Channels
-- Microsoft Edge Add-ons (v1.0.1 In Review): https://microsoftedge.microsoft.com/addons/detail/kaoichafigghccijafmdpgjpmnjdlocm
-- Firefox Add-ons (AMO, v1.0.1 Awaiting Review): https://addons.mozilla.org/en-US/firefox/addon/filingcraft-studio-pro/
+- Microsoft Edge Add-ons (Live v1.0.1, v1.0.2 In Review): https://microsoftedge.microsoft.com/addons/detail/kaoichafigghccijafmdpgjpmnjdlocm
+- Firefox Add-ons (AMO, Live v1.0.1, v1.0.2 Awaiting Review): https://addons.mozilla.org/en-US/firefox/addon/filingcraft-studio-pro/
 
 ## Pricing & Channels
 - Free Plan: Unlimited SEC ticker/CIK lookup, 3-year 3-statement view, live Formulas (=fx) preview grid, CSV sheet export, top 3 Item 1A Risk Redline clauses.
