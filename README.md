@@ -6,5 +6,5 @@ Zero-server Manifest V3 browser extension for U.S. SEC EDGAR 10-K / 10-Q XBRL mo
 - Sample Brief: https://filingcraft-studio.pages.dev/showcase/aapl-10k-research-brief.html
 - Microsoft Edge Add-ons: https://microsoftedge.microsoft.com/addons/detail/kaoichafigghccijafmdpgjpmnjdlocm
 - Firefox Add-ons (AMO): https://addons.mozilla.org/en-US/firefox/addon/filingcraft-studio-pro/
-- Pro Monthly ($5.99/mo): https://yujun57.gumroad.com/l/filingcraft-pro-monthly
-- Pro Lifetime ($29.90): https://yujun57.gumroad.com/l/filingcraft-pro-lifetime
+- Pro Monthly ($12/mo): https://yujun57.gumroad.com/l/filingcraft-pro-monthly
+- Pro Lifetime ($49): https://yujun57.gumroad.com/l/filingcraft-pro-lifetime

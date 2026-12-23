@@ -16,5 +16,5 @@
 
 ## Pricing & Channels
 - Free Plan: Unlimited SEC ticker/CIK lookup, 3-year 3-statement view, live Formulas (=fx) preview grid, CSV sheet export, top 3 Item 1A Risk Redline clauses.
-- Pro Lifetime ($29.90 one-time, up to 3 devices): https://yujun57.gumroad.com/l/filingcraft-pro-lifetime
-- Pro Monthly ($5.99/mo): https://yujun57.gumroad.com/l/filingcraft-pro-monthly
+- Pro Lifetime ($49 one-time, up to 3 devices): https://yujun57.gumroad.com/l/filingcraft-pro-lifetime
+- Pro Monthly ($12/mo): https://yujun57.gumroad.com/l/filingcraft-pro-monthly
